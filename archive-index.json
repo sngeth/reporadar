@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-15",
+    "name": "Ebony-Vinyl/dsh-our-free-model",
+    "stars": 75636,
+    "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up...",
+    "url": "archive/2026-11-15.json"
+  },
+  {
     "date": "2026-11-08",
     "name": "deepseek-ai/deepseek-harness",
     "stars": 276350,
